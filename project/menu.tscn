@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://dbhoach37veii"]
+
+[ext_resource type="Texture2D" uid="uid://rudri6unmp6a" path="res://menu/menu_bg .jpeg" id="1_lti8b"]
+[ext_resource type="Texture2D" uid="uid://bgdjkd82gscft" path="res://menu/btn_1.png" id="2_4hy44"]
+[ext_resource type="Texture2D" uid="uid://b10vbw5ym8eh6" path="res://menu/btn_3.png" id="3_ytr4m"]
+[ext_resource type="Texture2D" uid="uid://ym7kq443le5l" path="res://menu/btn_2.png" id="4_ytr4m"]
+[ext_resource type="Texture2D" uid="uid://cvq7vjv4b23bx" path="res://menu/btn_4.png" id="5_l48gv"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nrnbx"]
+texture = ExtResource("2_4hy44")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_iqepy"]
+texture = ExtResource("3_ytr4m")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_h1wq0"]
+texture = ExtResource("3_ytr4m")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_awk0x"]
+texture = ExtResource("4_ytr4m")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dwrpx"]
+texture = ExtResource("5_l48gv")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_g7jxm"]
+texture = ExtResource("5_l48gv")
+
+[node name="Menu" type="MainMenu" unique_id=612087109]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1842323064]
+layout_mode = 0
+offset_right = 199.0
+offset_bottom = 93.0
+
+[node name="MenuBg" type="Sprite2D" parent="TextureRect" unique_id=216199440]
+position = Vector2(577.37506, 325.25003)
+scale = Vector2(0.42989162, 0.42918876)
+texture = ExtResource("1_lti8b")
+
+[node name="Play" type="Button" parent="." unique_id=705334096]
+layout_mode = 0
+offset_left = 333.0
+offset_top = 309.0
+offset_right = 834.0
+offset_bottom = 440.0
+theme_override_font_sizes/font_size = 57
+theme_override_styles/normal = SubResource("StyleBoxTexture_nrnbx")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_iqepy")
+theme_override_styles/hover = SubResource("StyleBoxTexture_h1wq0")
+
+[node name="Quit" type="Button" parent="." unique_id=772768967]
+layout_mode = 0
+offset_left = 408.0
+offset_top = 482.0
+offset_right = 764.0
+offset_bottom = 605.0
+theme_override_font_sizes/font_size = 57
+theme_override_styles/normal = SubResource("StyleBoxTexture_awk0x")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_dwrpx")
+theme_override_styles/hover = SubResource("StyleBoxTexture_g7jxm")
+
+[connection signal="pressed" from="Play" to="." method="on_play_pressed"]
+[connection signal="pressed" from="Quit" to="." method="on_quit_pressed"]

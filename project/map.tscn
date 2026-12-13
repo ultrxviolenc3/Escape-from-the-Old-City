@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dxak20i5pp108"]
+
+[ext_resource type="PackedScene" uid="uid://ci6ue64lk47hu" path="res://Player/plyaer.tscn" id="1_c7s6e"]
+
+[node name="map" type="Node2D" unique_id=621206131]
+
+[node name="Label" type="Label" parent="." unique_id=1575728221]
+offset_left = 423.0
+offset_top = 203.0
+offset_right = 730.0
+offset_bottom = 359.0
+theme_override_font_sizes/font_size = 48
+text = "Icheri Sheher"
+
+[node name="Plyaer" parent="." unique_id=559514830 instance=ExtResource("1_c7s6e")]
+position = Vector2(38, 116)

@@ -1,0 +1,15 @@
+# Сборка CLion / CMake
+cmake-build-*/
+build/
+.idea/
+
+# Кэш Godot
+.godot/
+project/.godot/
+
+# Бинарники и DLL
+bin/
+project/bin/windows/*.dll
+*.obj
+*.a
+*.lib
