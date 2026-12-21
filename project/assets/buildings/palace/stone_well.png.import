@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://k4b6gfhjy7pe"
-path="res://.godot/imported/stone_planter.png-a8a831ab3fd709b566a9e541ac2b9347.ctex"
+uid="uid://c0juucpor3ce6"
+path="res://.godot/imported/stone_well.png-dd94c346ee17fe0f0e7990c9b8ff6449.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/buildings/stone_planter.png"
-dest_files=["res://.godot/imported/stone_planter.png-a8a831ab3fd709b566a9e541ac2b9347.ctex"]
+source_file="res://assets/buildings/palace/stone_well.png"
+dest_files=["res://.godot/imported/stone_well.png-dd94c346ee17fe0f0e7990c9b8ff6449.ctex"]
 
 [params]
 

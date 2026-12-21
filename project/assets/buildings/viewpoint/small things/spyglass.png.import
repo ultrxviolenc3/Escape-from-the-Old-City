@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0juucpor3ce6"
-path="res://.godot/imported/stone_well.png-e78f0e6a59fd5304e1753802d90c0b9f.ctex"
+uid="uid://dhbo0vwwia5vx"
+path="res://.godot/imported/spyglass.png-148a95cd9a0405ba7b3603bf2e5fea2f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/buildings/stone_well.png"
-dest_files=["res://.godot/imported/stone_well.png-e78f0e6a59fd5304e1753802d90c0b9f.ctex"]
+source_file="res://assets/buildings/viewpoint/small things/spyglass.png"
+dest_files=["res://.godot/imported/spyglass.png-148a95cd9a0405ba7b3603bf2e5fea2f.ctex"]
 
 [params]
 

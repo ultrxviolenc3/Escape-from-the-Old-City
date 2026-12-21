@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bwfx7fd23et6q"]
+
+[ext_resource type="Texture2D" uid="uid://cel3xwfkwxdp7" path="res://characters/player/idle/idle_2.png" id="1_hqtel"]
+[ext_resource type="Texture2D" uid="uid://5luobvdltdru" path="res://characters/player/idle/idle_3.png" id="2_sweqy"]
+[ext_resource type="Texture2D" uid="uid://bfc4stx83ydm5" path="res://characters/player/idle/idle_1.png" id="3_2hs0m"]
+[ext_resource type="Texture2D" uid="uid://cuf6ginhybyvk" path="res://characters/player/idle/idle_4.png" id="4_1jxqw"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dw050"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_hqtel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_sweqy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_2hs0m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1jxqw")
+}],
+"loop": 2,
+"name": &"default",
+"speed": 1.2
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b26j0"]
+size = Vector2(23, 32)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1987162242]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1038803135]
+position = Vector2(0, -1)
+sprite_frames = SubResource("SpriteFrames_dw050")
+autoplay = "default"
+frame_progress = 0.44238982
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1319214425]
+position = Vector2(-0.5, 13)
+shape = SubResource("RectangleShape2D_b26j0")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=172599033]

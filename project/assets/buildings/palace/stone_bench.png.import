@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cy8hbwouhhckr"
-path="res://.godot/imported/palace tree.png-78856b89ff88470f99a5c5aae23330bc.ctex"
+uid="uid://c5qpohep8l714"
+path="res://.godot/imported/stone_bench.png-943e4c2e79cc36249761554881db868c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/buildings/palace tree.png"
-dest_files=["res://.godot/imported/palace tree.png-78856b89ff88470f99a5c5aae23330bc.ctex"]
+source_file="res://assets/buildings/palace/stone_bench.png"
+dest_files=["res://.godot/imported/stone_bench.png-943e4c2e79cc36249761554881db868c.ctex"]
 
 [params]
 
