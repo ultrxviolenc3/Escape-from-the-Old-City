@@ -53,3 +53,8 @@ CMakeUserPresets.json
 /project/bin/*
 !/project/bin/*.gdextension
 !/project/bin/*.gdextension.uid
+
+/Viktoriya_player.zip
+/doc_classes/
+/src/example_class.cpp
+/src/example_class.h
