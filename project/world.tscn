@@ -1,6 +1,5 @@
 [gd_scene format=4 uid="uid://rcff67o0blte"]
 
-[ext_resource type="PackedScene" path="res://door.tscn" id="door_01"]
 [ext_resource type="Texture2D" uid="uid://ceaq1tw0j0dvp" path="res://assets/buildings/gate/gate.png" id="1_k3n1d"]
 [ext_resource type="Texture2D" uid="uid://7d2l6gdhtk84" path="res://assets/buildings/maiden tower/tower/tower.png" id="2_2o6r5"]
 [ext_resource type="Texture2D" uid="uid://cl1g5jb7t4pi6" path="res://assets/ground/coast/inner_top_right.png" id="3_55kwu"]
@@ -382,6 +381,7 @@
 [ext_resource type="Texture2D" uid="uid://dqbe2dqkpdwux" path="res://assets/buildings/houses/house_rooftop_stair/left.png" id="378_3cmem"]
 [ext_resource type="Texture2D" uid="uid://1u5d570jxxqt" path="res://assets/buildings/houses/front/house_twin_residence.png" id="380_c1k6x"]
 [ext_resource type="Texture2D" uid="uid://bdqhjufpq8haa" path="res://assets/ground/collision/collision_tile.png" id="381_c1k6x"]
+[ext_resource type="PackedScene" path="res://door.tscn" id="door_01"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q42o5"]
 texture = ExtResource("3_55kwu")
@@ -5356,9 +5356,9 @@ scale = Vector2(0.8, 0.8)
 texture = ExtResource("278_bgum7")
 
 [node name="Player" parent="." unique_id=1987162242 instance=ExtResource("279_dolbq")]
+speed = 100.0
 z_index = 6
-position = Vector2(267, 288)
-collision_layer = 2
+position = Vector2(266, 89)
 
 [node name="RailVertical" type="Sprite2D" parent="." unique_id=472659227]
 z_index = -2
@@ -9266,17 +9266,17 @@ texture = ExtResource("226_jjs8q")
 position = Vector2(1085, 618)
 texture = ExtResource("225_kdpi4")
 
-[node name="Door_grandma" parent="." instance=ExtResource("door_01")]
-position = Vector2(-953, 203)
+[node name="Door_grandma" parent="." unique_id=1298777609 instance=ExtResource("door_01")]
 target_scene = "res://locations/grandma.tscn"
 door_id = "grandma"
+position = Vector2(-953, 203)
 
-[node name="Door_palace" parent="." instance=ExtResource("door_01")]
-position = Vector2(-389, 1569)
+[node name="Door_palace" parent="." unique_id=751912145 instance=ExtResource("door_01")]
 target_scene = "res://locations/palace.tscn"
 door_id = "palace"
+position = Vector2(-389, 1569)
 
-[node name="Door_teahouse" parent="." instance=ExtResource("door_01")]
-position = Vector2(1408, 1019)
+[node name="Door_teahouse" parent="." unique_id=397741630 instance=ExtResource("door_01")]
 target_scene = "res://locations/teahouse.tscn"
 door_id = "teahouse"
+position = Vector2(1408, 1019)

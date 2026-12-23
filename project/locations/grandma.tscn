@@ -1,74 +1,583 @@
-[gd_scene format=3 uid="uid://cv8hhc4e2ybjc"]
+[gd_scene format=3 uid="uid://bw43vnqi1kngr"]
 
-[ext_resource type="PackedScene" path="res://door.tscn" id="door_01"]
-[ext_resource type="PackedScene" path="res://player.tscn" id="hero_01"]
-[ext_resource type="Texture2D" path="res://assets/buildings/nene house/small details/carpet.png" id="rug_01"]
-[ext_resource type="Texture2D" path="res://assets/ground/tiles/center.png" id="floor_01"]
+[ext_resource type="Texture2D" uid="uid://daowlkypsm8c2" path="res://assets/nene house inside/Base.png" id="Base"]
+[ext_resource type="Texture2D" uid="uid://dauwn6d52cytb" path="res://assets/nene house inside/Bed.png" id="Bed"]
+[ext_resource type="Texture2D" uid="uid://dvbryrgf4jvy0" path="res://assets/nene house inside/Big.png" id="Big"]
+[ext_resource type="Texture2D" uid="uid://dgqpneodntoad" path="res://assets/nene house inside/Bread.png" id="Bread"]
+[ext_resource type="Texture2D" uid="uid://nns3188vtkgm" path="res://assets/nene house inside/Chest.png" id="Chest"]
+[ext_resource type="Texture2D" uid="uid://f70g8nhei0is" path="res://assets/nene house inside/Closed.png" id="Closed"]
+[ext_resource type="Texture2D" uid="uid://bj8gbyf1x7h1b" path="res://assets/nene house inside/Cushion.png" id="Cushion"]
+[ext_resource type="Texture2D" uid="uid://b4fdc3g6wshb3" path="res://assets/nene house inside/cushioned_bench.png" id="cushioned_bench"]
+[ext_resource type="Texture2D" uid="uid://c1kwulqr3whm1" path="res://assets/nene house inside/Edge.png" id="Edge"]
+[ext_resource type="Texture2D" uid="uid://nkxr3wdbfsta" path="res://assets/nene house inside/empty_wicker_basket.png" id="empty_wicker_basket"]
+[ext_resource type="Texture2D" uid="uid://cqypsg2nht2tj" path="res://assets/nene house inside/End.png" id="End"]
+[ext_resource type="PackedScene" path="res://door.tscn" id="exit"]
+[ext_resource type="Texture2D" uid="uid://ck1rwlc83gar8" path="res://assets/nene house inside/folded_carpets.png" id="folded_carpets"]
+[ext_resource type="Texture2D" uid="uid://b1m1qbmscual8" path="res://assets/nene house inside/grape_basket.png" id="grape_basket"]
+[ext_resource type="Texture2D" uid="uid://2tl1jh2uum1e" path="res://assets/nene house inside/Half.png" id="Half"]
+[ext_resource type="Texture2D" uid="uid://gbyoq5yfpxii" path="res://assets/nene house inside/hanging_herbs.png" id="hanging_herbs"]
+[ext_resource type="PackedScene" uid="uid://d2orq0d3h123f" path="res://player.tscn" id="hero"]
+[ext_resource type="Texture2D" uid="uid://b7pcaj7ccfysq" path="res://assets/nene house inside/Hutch.png" id="Hutch"]
+[ext_resource type="Texture2D" uid="uid://jwlp30ghqu2r" path="res://assets/nene house inside/kilim.png" id="kilim"]
+[ext_resource type="Texture2D" uid="uid://bfyxd3fxryhxm" path="res://assets/nene house inside/Loom.png" id="Loom"]
+[ext_resource type="Texture2D" uid="uid://s5ovvglh4vns" path="res://assets/nene house inside/low_stool.png" id="low_stool"]
+[ext_resource type="Texture2D" uid="uid://0bdfh6iahq6n" path="res://assets/nene house inside/Mat.png" id="Mat"]
+[ext_resource type="Texture2D" uid="uid://dopnhlra60hep" path="res://assets/nene house inside/Open.png" id="Open"]
+[ext_resource type="Texture2D" uid="uid://bts1adq1x1uq8" path="res://assets/nene house inside/Oven.png" id="Oven"]
+[ext_resource type="Texture2D" uid="uid://bjbmqjtb86qty" path="res://assets/nene house inside/Pans.png" id="Pans"]
+[ext_resource type="Texture2D" uid="uid://kyo5uuf2qeql" path="res://assets/nene house inside/pomegranate_basket.png" id="pomegranate_basket"]
+[ext_resource type="Texture2D" uid="uid://dik2d12u5wga3" path="res://assets/nene house inside/potted_plant.png" id="potted_plant"]
+[ext_resource type="Texture2D" uid="uid://c5c1eemee4eqb" path="res://assets/nene house inside/Quilts.png" id="Quilts"]
+[ext_resource type="Texture2D" uid="uid://d31js63xqvfav" path="res://assets/nene house inside/Runner.png" id="Runner"]
+[ext_resource type="Texture2D" uid="uid://0pykw7f0r5x2" path="res://assets/nene house inside/Short.png" id="Short"]
+[ext_resource type="Texture2D" uid="uid://dmrwf23dpqxnu" path="res://assets/nene house inside/Side.png" id="Side"]
+[ext_resource type="Texture2D" uid="uid://ggylryukkjhs" path="res://assets/nene house inside/Table.png" id="Table"]
+[ext_resource type="Texture2D" uid="uid://s63mdffxjqk6" path="res://assets/nene house inside/terracotta_water_jars.png" id="terracotta_water_jars"]
+[ext_resource type="Texture2D" uid="uid://div04hcaty4m1" path="res://assets/nene house inside/Tray.png" id="Tray"]
+[ext_resource type="Texture2D" uid="uid://e532m83uim5p" path="res://assets/nene house inside/Wall.png" id="Wall"]
+[ext_resource type="Texture2D" uid="uid://c7il62tpj3ymp" path="res://assets/nene house inside/wall_lantern.png" id="wall_lantern"]
+[ext_resource type="Texture2D" uid="uid://w87kdts4wfwx" path="res://assets/nene house inside/Window.png" id="Window"]
+[ext_resource type="Texture2D" uid="uid://dc66d6uuv2wau" path="res://assets/nene house inside/Wood.png" id="Wood"]
+[ext_resource type="Texture2D" uid="uid://dlk10yre4ctgp" path="res://assets/nene house inside/workbench_with_towel.png" id="workbench_with_towel"]
+[ext_resource type="Texture2D" uid="uid://tcbucsl6qeuo" path="res://assets/nene house inside/Yarn.png" id="Yarn"]
 
-[sub_resource type="RectangleShape2D" id="Horizontal"]
-size = Vector2(512, 20)
+[sub_resource type="RectangleShape2D" id="Bed"]
+size = Vector2(78, 49)
 
-[sub_resource type="RectangleShape2D" id="Vertical"]
-size = Vector2(20, 280)
+[sub_resource type="RectangleShape2D" id="Chest"]
+size = Vector2(56, 19)
 
-[node name="Grandma" type="Node2D" unique_id=919111171]
+[sub_resource type="RectangleShape2D" id="potted_plant"]
+size = Vector2(29, 14)
 
-[node name="Frame" type="Polygon2D" parent="."]
-polygon = PackedVector2Array(60, 28, 580, 28, 580, 332, 60, 332)
-color = Color(0.36, 0.18, 0.11, 1)
+[sub_resource type="RectangleShape2D" id="cushioned_bench"]
+size = Vector2(56, 15)
 
-[node name="Floor" type="Sprite2D" parent="."]
-position = Vector2(320, 180)
-texture = ExtResource("floor_01")
-texture_repeat = 2
-region_enabled = true
-region_rect = Rect2(0, 0, 496, 280)
+[sub_resource type="RectangleShape2D" id="Closed"]
+size = Vector2(61, 20)
 
-[node name="Rug" type="Sprite2D" parent="."]
-position = Vector2(320, 155)
-texture = ExtResource("rug_01")
+[sub_resource type="RectangleShape2D" id="Oven"]
+size = Vector2(63, 28)
 
-[node name="Title" type="Label" parent="."]
-offset_left = 80.0
-offset_top = 50.0
-offset_right = 560.0
-offset_bottom = 80.0
-horizontal_alignment = 1
-theme_override_colors/font_color = Color(0.29, 0.13, 0.08, 1)
-text = "Дом бабушки"
+[sub_resource type="RectangleShape2D" id="Wood"]
+size = Vector2(36, 14)
 
-[node name="Threshold" type="Polygon2D" parent="."]
-polygon = PackedVector2Array(280, 295, 360, 295, 360, 321, 280, 321)
-color = Color(0.45, 0.24, 0.14, 1)
+[sub_resource type="RectangleShape2D" id="terracotta_water_jars"]
+size = Vector2(28, 16)
 
-[node name="Walls" type="StaticBody2D" parent="."]
+[sub_resource type="RectangleShape2D" id="workbench_with_towel"]
+size = Vector2(44, 20)
 
-[node name="North" type="CollisionShape2D" parent="Walls"]
-position = Vector2(320, 30)
-shape = SubResource("Horizontal")
+[sub_resource type="RectangleShape2D" id="low_stool"]
+size = Vector2(18, 12)
 
-[node name="South" type="CollisionShape2D" parent="Walls"]
-position = Vector2(320, 330)
-shape = SubResource("Horizontal")
+[sub_resource type="RectangleShape2D" id="Table"]
+size = Vector2(94, 33)
 
-[node name="West" type="CollisionShape2D" parent="Walls"]
-position = Vector2(62, 180)
-shape = SubResource("Vertical")
+[sub_resource type="RectangleShape2D" id="Loom"]
+size = Vector2(56, 16)
 
-[node name="East" type="CollisionShape2D" parent="Walls"]
-position = Vector2(578, 180)
-shape = SubResource("Vertical")
+[sub_resource type="RectangleShape2D" id="folded_carpets"]
+size = Vector2(43, 17)
 
-[node name="Player" parent="." instance=ExtResource("hero_01")]
-position = Vector2(320, 232)
+[sub_resource type="RectangleShape2D" id="low_stool1"]
+size = Vector2(18, 11)
+
+[sub_resource type="RectangleShape2D" id="Hutch"]
+size = Vector2(54, 19)
+
+[sub_resource type="RectangleShape2D" id="grape_basket"]
+size = Vector2(30, 12)
+
+[sub_resource type="RectangleShape2D" id="potted_plant1"]
+size = Vector2(28, 17)
+
+[sub_resource type="RectangleShape2D" id="North"]
+size = Vector2(576, 20)
+
+[sub_resource type="RectangleShape2D" id="South"]
+size = Vector2(576, 20)
+
+[sub_resource type="RectangleShape2D" id="West"]
+size = Vector2(20, 234)
+
+[sub_resource type="RectangleShape2D" id="East"]
+size = Vector2(20, 234)
+
+[sub_resource type="RectangleShape2D" id="CabinetZone"]
+size = Vector2(72, 42)
+
+[sub_resource type="RectangleShape2D" id="TableZone"]
+size = Vector2(106, 44)
+
+[node name="Grandma" type="Node2D" unique_id=668298210]
+texture_filter = 1
+
+[node name="Base" type="Sprite2D" parent="." unique_id=1907900800]
+position = Vector2(44, 106)
+texture = ExtResource("Base")
+centered = false
+
+[node name="Window" type="Sprite2D" parent="." unique_id=2116137557]
+position = Vector2(32, 10)
+texture = ExtResource("Window")
+centered = false
+
+[node name="Window1" type="Sprite2D" parent="." unique_id=592795389]
+position = Vector2(80, 10)
+texture = ExtResource("Window")
+centered = false
+
+[node name="Wall" type="Sprite2D" parent="." unique_id=1871432927]
+position = Vector2(128, 10)
+texture = ExtResource("Wall")
+centered = false
+
+[node name="Half" type="Sprite2D" parent="." unique_id=1497877070]
+position = Vector2(224, 10)
+texture = ExtResource("Half")
+centered = false
+
+[node name="Window2" type="Sprite2D" parent="." unique_id=525323635]
+position = Vector2(272, 10)
+texture = ExtResource("Window")
+centered = false
+
+[node name="Window3" type="Sprite2D" parent="." unique_id=1139125719]
+position = Vector2(320, 10)
+texture = ExtResource("Window")
+centered = false
+
+[node name="Half1" type="Sprite2D" parent="." unique_id=2033036924]
+position = Vector2(368, 10)
+texture = ExtResource("Half")
+centered = false
+
+[node name="Wall1" type="Sprite2D" parent="." unique_id=175839536]
+position = Vector2(416, 10)
+texture = ExtResource("Wall")
+centered = false
+
+[node name="Wall2" type="Sprite2D" parent="." unique_id=148726561]
+position = Vector2(512, 10)
+texture = ExtResource("Wall")
+centered = false
+
+[node name="Side" type="Sprite2D" parent="." unique_id=817414954]
+position = Vector2(32, 106)
+texture = ExtResource("Side")
+centered = false
+
+[node name="Side1" type="Sprite2D" parent="." unique_id=1214009157]
+position = Vector2(32, 202)
+texture = ExtResource("Side")
+centered = false
+
+[node name="Short" type="Sprite2D" parent="." unique_id=1614771198]
+position = Vector2(32, 298)
+texture = ExtResource("Short")
+centered = false
+
+[node name="Side2" type="Sprite2D" parent="." unique_id=2161806]
+position = Vector2(596, 106)
+texture = ExtResource("Side")
+centered = false
+
+[node name="Side3" type="Sprite2D" parent="." unique_id=1526148636]
+position = Vector2(596, 202)
+texture = ExtResource("Side")
+centered = false
+
+[node name="Short1" type="Sprite2D" parent="." unique_id=786974802]
+position = Vector2(596, 298)
+texture = ExtResource("Short")
+centered = false
+
+[node name="Edge" type="Sprite2D" parent="." unique_id=1326400164]
+position = Vector2(32, 340)
+texture = ExtResource("Edge")
+centered = false
+
+[node name="Edge1" type="Sprite2D" parent="." unique_id=1421321965]
+position = Vector2(128, 340)
+texture = ExtResource("Edge")
+centered = false
+
+[node name="Edge2" type="Sprite2D" parent="." unique_id=1481038555]
+position = Vector2(352, 340)
+texture = ExtResource("Edge")
+centered = false
+
+[node name="Edge3" type="Sprite2D" parent="." unique_id=144518982]
+position = Vector2(448, 340)
+texture = ExtResource("Edge")
+centered = false
+
+[node name="End" type="Sprite2D" parent="." unique_id=1704705611]
+position = Vector2(224, 340)
+texture = ExtResource("End")
+centered = false
+
+[node name="End1" type="Sprite2D" parent="." unique_id=697892680]
+position = Vector2(544, 340)
+texture = ExtResource("End")
+centered = false
+
+[node name="Mat" type="Sprite2D" parent="." unique_id=1036038514]
+position = Vector2(53, 114)
+texture = ExtResource("Mat")
+centered = false
+
+[node name="Big" type="Sprite2D" parent="." unique_id=1470443916]
+position = Vector2(245, 156)
+texture = ExtResource("Big")
+centered = false
+
+[node name="Runner" type="Sprite2D" parent="." unique_id=1899582410]
+position = Vector2(64, 262)
+texture = ExtResource("Runner")
+centered = false
+
+[node name="kilim" type="Sprite2D" parent="." unique_id=1600191878]
+position = Vector2(276, 293)
+texture = ExtResource("kilim")
+centered = false
+
+[node name="Mat1" type="Sprite2D" parent="." unique_id=2094039547]
+position = Vector2(461, 190)
+texture = ExtResource("Mat")
+centered = false
+
+[node name="wall_lantern" type="Sprite2D" parent="." unique_id=1274676518]
+position = Vector2(121, 34)
+texture = ExtResource("wall_lantern")
+centered = false
+
+[node name="wall_lantern1" type="Sprite2D" parent="." unique_id=1237979064]
+position = Vector2(244, 40)
+texture = ExtResource("wall_lantern")
+centered = false
+
+[node name="wall_lantern2" type="Sprite2D" parent="." unique_id=417662126]
+position = Vector2(368, 40)
+texture = ExtResource("wall_lantern")
+centered = false
+
+[node name="hanging_herbs" type="Sprite2D" parent="." unique_id=483327508]
+position = Vector2(187, 45)
+texture = ExtResource("hanging_herbs")
+centered = false
+
+[node name="Pans" type="Sprite2D" parent="." unique_id=29028434]
+position = Vector2(466, 39)
+texture = ExtResource("Pans")
+centered = false
+
+[node name="Bed" type="Sprite2D" parent="." unique_id=248635370]
+position = Vector2(62, 96)
+texture = ExtResource("Bed")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="Bed" unique_id=1627066569]
+
+[node name="Shape" type="CollisionShape2D" parent="Bed/Body" unique_id=1328269793]
+position = Vector2(42, 39)
+shape = SubResource("Bed")
+
+[node name="Chest" type="Sprite2D" parent="." unique_id=236307887]
+position = Vector2(157, 107)
+texture = ExtResource("Chest")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="Chest" unique_id=981217829]
+
+[node name="Shape" type="CollisionShape2D" parent="Chest/Body" unique_id=1948209948]
+position = Vector2(29, 25)
+shape = SubResource("Chest")
+
+[node name="Quilts" type="Sprite2D" parent="." unique_id=731721289]
+position = Vector2(158, 82)
+texture = ExtResource("Quilts")
+centered = false
+
+[node name="potted_plant" type="Sprite2D" parent="." unique_id=833369114]
+position = Vector2(222, 90)
+texture = ExtResource("potted_plant")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="potted_plant" unique_id=1800619746]
+
+[node name="Shape" type="CollisionShape2D" parent="potted_plant/Body" unique_id=16582197]
+position = Vector2(20, 39)
+shape = SubResource("potted_plant")
+
+[node name="cushioned_bench" type="Sprite2D" parent="." unique_id=507037858]
+position = Vector2(290, 92)
+texture = ExtResource("cushioned_bench")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="cushioned_bench" unique_id=1897530905]
+
+[node name="Shape" type="CollisionShape2D" parent="cushioned_bench/Body" unique_id=181322281]
+position = Vector2(30, 22)
+shape = SubResource("cushioned_bench")
+
+[node name="Closed" type="Sprite2D" parent="." unique_id=393614017]
+position = Vector2(391, 39)
+texture = ExtResource("Closed")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="Closed" unique_id=622349792]
+
+[node name="Shape" type="CollisionShape2D" parent="Closed/Body" unique_id=1391389751]
+position = Vector2(34, 86)
+shape = SubResource("Closed")
+
+[node name="Oven" type="Sprite2D" parent="." unique_id=1755729960]
+position = Vector2(517, 61)
+texture = ExtResource("Oven")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="Oven" unique_id=1706228438]
+
+[node name="Shape" type="CollisionShape2D" parent="Oven/Body" unique_id=834475632]
+position = Vector2(34, 57)
+shape = SubResource("Oven")
+
+[node name="Wood" type="Sprite2D" parent="." unique_id=1885241348]
+position = Vector2(472, 110)
+texture = ExtResource("Wood")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="Wood" unique_id=2009181552]
+
+[node name="Shape" type="CollisionShape2D" parent="Wood/Body" unique_id=1073029954]
+position = Vector2(19, 13)
+shape = SubResource("Wood")
+
+[node name="terracotta_water_jars" type="Sprite2D" parent="." unique_id=1573252964]
+position = Vector2(562, 149)
+texture = ExtResource("terracotta_water_jars")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="terracotta_water_jars" unique_id=860191862]
+
+[node name="Shape" type="CollisionShape2D" parent="terracotta_water_jars/Body" unique_id=1775215475]
+position = Vector2(15, 24)
+shape = SubResource("terracotta_water_jars")
+
+[node name="workbench_with_towel" type="Sprite2D" parent="." unique_id=1971632211]
+position = Vector2(496, 177)
+texture = ExtResource("workbench_with_towel")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="workbench_with_towel" unique_id=1063239095]
+
+[node name="Shape" type="CollisionShape2D" parent="workbench_with_towel/Body" unique_id=1540508569]
+position = Vector2(24, 20)
+shape = SubResource("workbench_with_towel")
+
+[node name="Bread" type="Sprite2D" parent="." unique_id=1080442487]
+position = Vector2(498, 166)
+texture = ExtResource("Bread")
+centered = false
+
+[node name="low_stool" type="Sprite2D" parent="." unique_id=602064668]
+position = Vector2(466, 213)
+texture = ExtResource("low_stool")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="low_stool" unique_id=232242380]
+
+[node name="Shape" type="CollisionShape2D" parent="low_stool/Body" unique_id=2047994839]
+position = Vector2(11, 13)
+shape = SubResource("low_stool")
+
+[node name="Table" type="Sprite2D" parent="." unique_id=914386572]
+position = Vector2(266, 171)
+texture = ExtResource("Table")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="Table" unique_id=1160480241]
+
+[node name="Shape" type="CollisionShape2D" parent="Table/Body" unique_id=981161385]
+position = Vector2(51, 42)
+shape = SubResource("Table")
+
+[node name="Tray" type="Sprite2D" parent="." unique_id=296656350]
+position = Vector2(287, 176)
+texture = ExtResource("Tray")
+centered = false
+
+[node name="Cushion" type="Sprite2D" parent="." unique_id=189712956]
+position = Vector2(213, 197)
+texture = ExtResource("Cushion")
+centered = false
+
+[node name="Cushion1" type="Sprite2D" parent="." unique_id=1054600289]
+position = Vector2(388, 196)
+texture = ExtResource("Cushion")
+centered = false
+
+[node name="pomegranate_basket" type="Sprite2D" parent="." unique_id=1043166717]
+position = Vector2(361, 228)
+texture = ExtResource("pomegranate_basket")
+centered = false
+
+[node name="Loom" type="Sprite2D" parent="." unique_id=616556474]
+position = Vector2(64, 221)
+texture = ExtResource("Loom")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="Loom" unique_id=1698959752]
+
+[node name="Shape" type="CollisionShape2D" parent="Loom/Body" unique_id=1361169849]
+position = Vector2(31, 56)
+shape = SubResource("Loom")
+
+[node name="Yarn" type="Sprite2D" parent="." unique_id=336677081]
+position = Vector2(131, 276)
+texture = ExtResource("Yarn")
+centered = false
+
+[node name="folded_carpets" type="Sprite2D" parent="." unique_id=1924434800]
+position = Vector2(55, 296)
+texture = ExtResource("folded_carpets")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="folded_carpets" unique_id=968424915]
+
+[node name="Shape" type="CollisionShape2D" parent="folded_carpets/Body" unique_id=938156047]
+position = Vector2(25, 25)
+shape = SubResource("folded_carpets")
+
+[node name="low_stool1" type="Sprite2D" parent="." unique_id=564496924]
+position = Vector2(156, 242)
+texture = ExtResource("low_stool")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="low_stool1" unique_id=914000750]
+
+[node name="Shape" type="CollisionShape2D" parent="low_stool1/Body" unique_id=1864073760]
+position = Vector2(11, 13)
+shape = SubResource("low_stool1")
+
+[node name="Hutch" type="Sprite2D" parent="." unique_id=838931400]
+position = Vector2(522, 244)
+texture = ExtResource("Hutch")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="Hutch" unique_id=1868572122]
+
+[node name="Shape" type="CollisionShape2D" parent="Hutch/Body" unique_id=1686448996]
+position = Vector2(29, 59)
+shape = SubResource("Hutch")
+
+[node name="grape_basket" type="Sprite2D" parent="." unique_id=20526279]
+position = Vector2(479, 289)
+texture = ExtResource("grape_basket")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="grape_basket" unique_id=40834035]
+
+[node name="Shape" type="CollisionShape2D" parent="grape_basket/Body" unique_id=940406707]
+position = Vector2(18, 17)
+shape = SubResource("grape_basket")
+
+[node name="courtyard_broom" type="Sprite2D" parent="." unique_id=1039104008]
+position = Vector2(574, 260)
+centered = false
+
+[node name="empty_wicker_basket" type="Sprite2D" parent="." unique_id=323159560]
+position = Vector2(434, 303)
+texture = ExtResource("empty_wicker_basket")
+centered = false
+
+[node name="potted_plant1" type="Sprite2D" parent="." unique_id=708410267]
+position = Vector2(189, 281)
+texture = ExtResource("potted_plant")
+centered = false
+
+[node name="Body" type="StaticBody2D" parent="potted_plant1" unique_id=294529787]
+
+[node name="Shape" type="CollisionShape2D" parent="potted_plant1/Body" unique_id=1326682953]
+position = Vector2(20, 37)
+shape = SubResource("potted_plant1")
+
+[node name="Open" type="Sprite2D" parent="." unique_id=1489986865]
+visible = false
+position = Vector2(391, 39)
+texture = ExtResource("Open")
+centered = false
+
+[node name="Threshold" type="Polygon2D" parent="." unique_id=1991555506]
+color = Color(0.6, 0.37, 0.26, 1)
+polygon = PackedVector2Array(288, 338, 352, 338, 352, 352, 288, 352)
+
+[node name="Bounds" type="StaticBody2D" parent="." unique_id=1462578561]
+
+[node name="NorthShape" type="CollisionShape2D" parent="Bounds" unique_id=148145713]
+position = Vector2(320, 96)
+shape = SubResource("North")
+
+[node name="SouthShape" type="CollisionShape2D" parent="Bounds" unique_id=1999722792]
+position = Vector2(320, 350)
+shape = SubResource("South")
+
+[node name="WestShape" type="CollisionShape2D" parent="Bounds" unique_id=2146311707]
+position = Vector2(34, 223)
+shape = SubResource("West")
+
+[node name="EastShape" type="CollisionShape2D" parent="Bounds" unique_id=437951304]
+position = Vector2(606, 223)
+shape = SubResource("East")
+
+[node name="CabinetZone" type="Area2D" parent="." unique_id=1136132073]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CabinetZoneShape" type="CollisionShape2D" parent="CabinetZone" unique_id=528220416]
+position = Vector2(425, 155)
+shape = SubResource("CabinetZone")
+
+[node name="TableZone" type="Area2D" parent="." unique_id=1049720062]
+collision_layer = 0
+collision_mask = 2
+
+[node name="TableZoneShape" type="CollisionShape2D" parent="TableZone" unique_id=410851918]
+position = Vector2(317, 249)
+shape = SubResource("TableZone")
+
+[node name="Player" parent="." unique_id=2147426141 instance=ExtResource("hero")]
 z_index = 6
+position = Vector2(320, 271)
 
-[node name="Exit" parent="." instance=ExtResource("door_01")]
-position = Vector2(320, 293)
+[node name="Camera2D" parent="Player" index="2" unique_id=1166432308]
+enabled = false
+limit_left = 0
+limit_top = 0
+limit_right = 640
+limit_bottom = 360
+
+[node name="Exit" parent="." unique_id=1337980249 instance=ExtResource("exit")]
 target_scene = "res://world.tscn"
 door_id = "grandma"
+position = Vector2(320, 332)
 
 [node name="SpawnPoint" parent="Exit" index="1"]
 position = Vector2(0, -61)
 
+[node name="Background" type="ColorRect" parent="." unique_id=616794181]
+z_index = -1
+offset_left = -366.0
+offset_top = -202.0
+offset_right = 1098.0
+offset_bottom = 650.0
+color = Color(0, 0, 0, 1)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1071341869]
+position = Vector2(320, 181)
+zoom = Vector2(1.12, 1.12)
+
+[editable path="Player"]
 [editable path="Exit"]
