@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d2jlxdce0oxbd"
-path="res://.godot/imported/fruit_market_stall.png-d25e5aca3b5d4e3d398be5144b148a1d.ctex"
+uid="uid://banu506vjy26g"
+path="res://.godot/imported/player_walk_down_03.png-8b6b2ad1265a886ffafbb4ca1d1a2601.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/buildings/markets/fruit_market_stall.png"
-dest_files=["res://.godot/imported/fruit_market_stall.png-d25e5aca3b5d4e3d398be5144b148a1d.ctex"]
+source_file="res://sprites/player_walk_down_03.png"
+dest_files=["res://.godot/imported/player_walk_down_03.png-8b6b2ad1265a886ffafbb4ca1d1a2601.ctex"]
 
 [params]
 

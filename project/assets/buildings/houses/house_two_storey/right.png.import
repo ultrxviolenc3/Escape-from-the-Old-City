@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://f4t1pkqxakqb"
-path="res://.godot/imported/carpet_pottery_stall.png-fdceea3ee8336003af93ad7909e6da04.ctex"
+uid="uid://cmpfx6krlro6n"
+path="res://.godot/imported/right.png-0a3c76660164a6e11ba43529f02dd3d5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/buildings/markets/carpet_pottery_stall.png"
-dest_files=["res://.godot/imported/carpet_pottery_stall.png-fdceea3ee8336003af93ad7909e6da04.ctex"]
+source_file="res://assets/buildings/houses/house_two_storey/right.png"
+dest_files=["res://.godot/imported/right.png-0a3c76660164a6e11ba43529f02dd3d5.ctex"]
 
 [params]
 
