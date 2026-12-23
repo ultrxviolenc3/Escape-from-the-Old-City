@@ -1,8 +1,0 @@
-[configuration]
-entry_symbol = "player_library_init"
-compatibility_minimum = "4.1"
-reloadable = true
-
-[libraries]
-windows.debug.x86_64 = "res://bin/libplayer_extension.dll"
-windows.release.x86_64 = "res://bin/libplayer_extension.dll"

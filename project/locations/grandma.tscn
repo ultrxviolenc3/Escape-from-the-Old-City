@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://cv8hhc4e2ybjc"]
+
+[ext_resource type="PackedScene" path="res://door.tscn" id="door_01"]
+[ext_resource type="PackedScene" path="res://player.tscn" id="hero_01"]
+[ext_resource type="Texture2D" path="res://assets/buildings/nene house/small details/carpet.png" id="rug_01"]
+[ext_resource type="Texture2D" path="res://assets/ground/tiles/center.png" id="floor_01"]
+
+[sub_resource type="RectangleShape2D" id="Horizontal"]
+size = Vector2(512, 20)
+
+[sub_resource type="RectangleShape2D" id="Vertical"]
+size = Vector2(20, 280)
+
+[node name="Grandma" type="Node2D" unique_id=919111171]
+
+[node name="Frame" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(60, 28, 580, 28, 580, 332, 60, 332)
+color = Color(0.36, 0.18, 0.11, 1)
+
+[node name="Floor" type="Sprite2D" parent="."]
+position = Vector2(320, 180)
+texture = ExtResource("floor_01")
+texture_repeat = 2
+region_enabled = true
+region_rect = Rect2(0, 0, 496, 280)
+
+[node name="Rug" type="Sprite2D" parent="."]
+position = Vector2(320, 155)
+texture = ExtResource("rug_01")
+
+[node name="Title" type="Label" parent="."]
+offset_left = 80.0
+offset_top = 50.0
+offset_right = 560.0
+offset_bottom = 80.0
+horizontal_alignment = 1
+theme_override_colors/font_color = Color(0.29, 0.13, 0.08, 1)
+text = "Дом бабушки"
+
+[node name="Threshold" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(280, 295, 360, 295, 360, 321, 280, 321)
+color = Color(0.45, 0.24, 0.14, 1)
+
+[node name="Walls" type="StaticBody2D" parent="."]
+
+[node name="North" type="CollisionShape2D" parent="Walls"]
+position = Vector2(320, 30)
+shape = SubResource("Horizontal")
+
+[node name="South" type="CollisionShape2D" parent="Walls"]
+position = Vector2(320, 330)
+shape = SubResource("Horizontal")
+
+[node name="West" type="CollisionShape2D" parent="Walls"]
+position = Vector2(62, 180)
+shape = SubResource("Vertical")
+
+[node name="East" type="CollisionShape2D" parent="Walls"]
+position = Vector2(578, 180)
+shape = SubResource("Vertical")
+
+[node name="Player" parent="." instance=ExtResource("hero_01")]
+position = Vector2(320, 232)
+z_index = 6
+
+[node name="Exit" parent="." instance=ExtResource("door_01")]
+position = Vector2(320, 293)
+target_scene = "res://world.tscn"
+door_id = "grandma"
+
+[node name="SpawnPoint" parent="Exit" index="1"]
+position = Vector2(0, -61)
+
+[editable path="Exit"]

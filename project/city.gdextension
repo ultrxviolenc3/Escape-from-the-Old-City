@@ -1,0 +1,8 @@
+[configuration]
+entry_symbol = "city_init"
+compatibility_minimum = "4.3"
+reloadable = false
+
+[libraries]
+windows.x86_64 = "res://bin/city.dll"
+linux.x86_64 = "res://bin/city.so"

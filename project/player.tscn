@@ -142,9 +142,10 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4sawc"]
-size = Vector2(25, 60)
+size = Vector2(22, 14)
 
-[node name="Player" type="Player" unique_id=1864333686]
+[node name="Player" type="Player" unique_id=1864333686 groups=["player"]]
+collision_layer = 2
 position = Vector2(400, 250)
 motion_mode = 1
 
@@ -153,6 +154,7 @@ sprite_frames = SubResource("SpriteFrames_4flbx")
 animation = &"walk_right"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1382804006]
+position = Vector2(0, 23)
 shape = SubResource("RectangleShape2D_4sawc")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1166432308]
