@@ -46,7 +46,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"idle",
-"speed": 6.0
+"speed": 4.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -145,16 +145,19 @@ animations = [{
 size = Vector2(22, 14)
 
 [node name="Player" type="Player" unique_id=1864333686 groups=["player"]]
-collision_layer = 2
 position = Vector2(400, 250)
+collision_layer = 2
 motion_mode = 1
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=468179168]
 sprite_frames = SubResource("SpriteFrames_4flbx")
-animation = &"walk_right"
+animation = &"idle"
+frame_progress = 0.68218243
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1382804006]
 position = Vector2(0, 23)
 shape = SubResource("RectangleShape2D_4sawc")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1166432308]
+zoom = Vector2(1.1, 1.1)
+process_callback = 0

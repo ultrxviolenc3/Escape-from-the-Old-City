@@ -1,0 +1,242 @@
+[gd_scene format=3 uid="uid://c2gds2mlg0kf1"]
+
+[ext_resource type="Texture2D" uid="uid://yyxmparacchj" path="res://assets/royal_smoke/Arch.png" id="Arch"]
+[ext_resource type="Texture2D" uid="uid://13kfjpgundrj" path="res://assets/royal_smoke/BurnerL.png" id="BurnerL"]
+[ext_resource type="Texture2D" uid="uid://csx8jo77pc248" path="res://assets/royal_smoke/BurnerR.png" id="BurnerR"]
+[ext_resource type="Texture2D" uid="uid://b6h0fr56jigi2" path="res://assets/royal_smoke/Carpet.png" id="Carpet"]
+[ext_resource type="PackedScene" path="res://door.tscn" id="door"]
+[ext_resource type="Texture2D" uid="uid://mluy88fte72d" path="res://assets/royal_smoke/East.png" id="East"]
+[ext_resource type="Texture2D" uid="uid://d1gwgq15b2vbm" path="res://assets/royal_smoke/ExitFloor.png" id="ExitFloor"]
+[ext_resource type="Texture2D" uid="uid://cvh1ubgarm0ae" path="res://assets/royal_smoke/FruitL.png" id="FruitL"]
+[ext_resource type="Texture2D" uid="uid://cotit1id75oel" path="res://assets/royal_smoke/FruitR.png" id="FruitR"]
+[ext_resource type="Texture2D" uid="uid://dyh6r37fotn35" path="res://assets/royal_smoke/LeftFloor.png" id="LeftFloor"]
+[ext_resource type="PackedScene" uid="uid://d2orq0d3h123f" path="res://player.tscn" id="player"]
+[ext_resource type="Texture2D" uid="uid://cfdsuxwbqp36q" path="res://assets/royal_smoke/RightFloor.png" id="RightFloor"]
+[ext_resource type="Shader" uid="uid://b7okkjkexo6ox" path="res://assets/royal_smoke/incense.gdshader" id="smoke"]
+[ext_resource type="Texture2D" uid="uid://bhp28s7n6tu" path="res://assets/royal_smoke/Takht.png" id="Takht"]
+[ext_resource type="Texture2D" uid="uid://be4inp2m3vdsm" path="res://assets/royal_smoke/West.png" id="West"]
+
+[sub_resource type="RectangleShape2D" id="North"]
+size = Vector2(799.5749, 211.37088)
+
+[sub_resource type="RectangleShape2D" id="West"]
+size = Vector2(18.172157, 450)
+
+[sub_resource type="RectangleShape2D" id="East"]
+size = Vector2(18.172157, 450)
+
+[sub_resource type="RectangleShape2D" id="Left"]
+size = Vector2(380.18066, 20.56323)
+
+[sub_resource type="RectangleShape2D" id="Right"]
+size = Vector2(380.18066, 20.56323)
+
+[sub_resource type="RectangleShape2D" id="Stop"]
+size = Vector2(39.213604, 11.477152)
+
+[sub_resource type="RectangleShape2D" id="TableL"]
+size = Vector2(88.46971, 56.907547)
+
+[sub_resource type="RectangleShape2D" id="TableR"]
+size = Vector2(88.46971, 56.907547)
+
+[sub_resource type="RectangleShape2D" id="Seat"]
+size = Vector2(241.97662, 34.90967)
+
+[sub_resource type="ShaderMaterial" id="MLeft"]
+shader = ExtResource("smoke")
+shader_parameter/phase = 0.0
+
+[sub_resource type="ShaderMaterial" id="MRight"]
+shader = ExtResource("smoke")
+shader_parameter/phase = 2.7
+
+[sub_resource type="RectangleShape2D" id="Audience"]
+size = Vector2(110, 66)
+
+[node name="ThroneRoom" type="Node2D" unique_id=1755688893]
+y_sort_enabled = true
+texture_filter = 2
+
+[node name="Walls" type="StaticBody2D" parent="." unique_id=753206984]
+position = Vector2(0.21253985, 0)
+
+[node name="North" type="CollisionShape2D" parent="Walls" unique_id=1660907447]
+position = Vector2(399.78745, 105.68544)
+shape = SubResource("North")
+
+[node name="West" type="CollisionShape2D" parent="Walls" unique_id=1701461535]
+position = Vector2(9.086079, 225)
+shape = SubResource("West")
+
+[node name="East" type="CollisionShape2D" parent="Walls" unique_id=232445050]
+position = Vector2(790.48883, 225)
+shape = SubResource("East")
+
+[node name="Left" type="CollisionShape2D" parent="Walls" unique_id=170419620]
+position = Vector2(190.09033, 439.71838)
+shape = SubResource("Left")
+
+[node name="Right" type="CollisionShape2D" parent="Walls" unique_id=1275623460]
+position = Vector2(609.4846, 439.71838)
+shape = SubResource("Right")
+
+[node name="Stop" type="CollisionShape2D" parent="Walls" unique_id=280900856]
+position = Vector2(399.78745, 453.8257)
+shape = SubResource("Stop")
+
+[node name="TableL" type="CollisionShape2D" parent="Walls" unique_id=369779825]
+position = Vector2(236.95537, 239.82466)
+shape = SubResource("TableL")
+
+[node name="TableR" type="CollisionShape2D" parent="Walls" unique_id=1571003425]
+position = Vector2(562.61957, 239.82466)
+shape = SubResource("TableR")
+
+[node name="Seat" type="CollisionShape2D" parent="Walls" unique_id=2101355786]
+position = Vector2(399.78745, 228.82571)
+shape = SubResource("Seat")
+
+[node name="West" type="Sprite2D" parent="." unique_id=647782068]
+z_index = -5
+position = Vector2(0.21253985, 0)
+scale = Vector2(0.47821465, 0.47821465)
+texture = ExtResource("West")
+centered = false
+
+[node name="East" type="Sprite2D" parent="." unique_id=1519724684]
+z_index = -5
+position = Vector2(608.0234, 0)
+scale = Vector2(0.47821465, 0.47821465)
+texture = ExtResource("East")
+centered = false
+
+[node name="Arch" type="Sprite2D" parent="." unique_id=1321834218]
+z_index = -5
+position = Vector2(191.49841, 0)
+scale = Vector2(0.47821465, 0.47821465)
+texture = ExtResource("Arch")
+centered = false
+
+[node name="FruitL" type="Sprite2D" parent="." unique_id=993936100]
+z_index = -5
+position = Vector2(191.49841, 191.28587)
+scale = Vector2(0.47821465, 0.47821465)
+texture = ExtResource("FruitL")
+centered = false
+
+[node name="FruitR" type="Sprite2D" parent="." unique_id=1362161323]
+z_index = -5
+position = Vector2(541.0733, 191.28587)
+scale = Vector2(0.47821465, 0.47821465)
+texture = ExtResource("FruitR")
+centered = false
+
+[node name="BurnerL" type="Sprite2D" parent="." unique_id=333988761]
+z_index = -5
+position = Vector2(258.92667, 191.28587)
+scale = Vector2(0.47821465, 0.47821465)
+texture = ExtResource("BurnerL")
+centered = false
+
+[node name="BurnerR" type="Sprite2D" parent="." unique_id=761082640]
+z_index = -5
+position = Vector2(501.3815, 191.28587)
+scale = Vector2(0.47821465, 0.47821465)
+texture = ExtResource("BurnerR")
+centered = false
+
+[node name="Takht" type="Sprite2D" parent="." unique_id=1864594241]
+z_index = -5
+position = Vector2(298.1403, 191.28587)
+scale = Vector2(0.47821465, 0.47821465)
+texture = ExtResource("Takht")
+centered = false
+
+[node name="Carpet" type="Sprite2D" parent="." unique_id=822619688]
+z_index = -5
+position = Vector2(308.661, 276.40808)
+scale = Vector2(0.47821465, 0.47821465)
+texture = ExtResource("Carpet")
+centered = false
+
+[node name="LeftFloor" type="Sprite2D" parent="." unique_id=818138945]
+z_index = -5
+position = Vector2(0.21253985, 276.40808)
+scale = Vector2(0.47821465, 0.47821465)
+texture = ExtResource("LeftFloor")
+centered = false
+
+[node name="RightFloor" type="Sprite2D" parent="." unique_id=1623822853]
+z_index = -5
+position = Vector2(490.86078, 276.40808)
+scale = Vector2(0.47821465, 0.47821465)
+texture = ExtResource("RightFloor")
+centered = false
+
+[node name="ExitFloor" type="Sprite2D" parent="." unique_id=1686671518]
+z_index = -5
+position = Vector2(0.21253985, 404.5696)
+scale = Vector2(0.47821465, 0.47821465)
+texture = ExtResource("ExitFloor")
+centered = false
+
+[node name="SmokeLeft" type="ColorRect" parent="." unique_id=550717731]
+z_index = 1
+material = SubResource("MLeft")
+offset_left = 262.40277
+offset_top = 153.80553
+offset_right = 300.40277
+offset_bottom = 212.80553
+mouse_filter = 2
+
+[node name="SmokeRight" type="ColorRect" parent="." unique_id=1137276113]
+z_index = 1
+material = SubResource("MRight")
+offset_left = 499.11902
+offset_top = 153.80553
+offset_right = 537.119
+offset_bottom = 212.80553
+mouse_filter = 2
+
+[node name="ShahSeat" type="Marker2D" parent="." unique_id=514970551]
+position = Vector2(400, 201)
+
+[node name="Shah" type="Sprite2D" parent="ShahSeat" unique_id=344431939]
+texture_filter = 1
+
+[node name="ShahZone" type="Area2D" parent="." unique_id=943352725]
+collision_layer = 0
+collision_mask = 2
+
+[node name="Audience" type="CollisionShape2D" parent="ShahZone" unique_id=230263679]
+position = Vector2(400, 265)
+shape = SubResource("Audience")
+
+[node name="GuardLeft" type="Marker2D" parent="." unique_id=1485792940]
+position = Vector2(283, 276)
+
+[node name="GuardRight" type="Marker2D" parent="." unique_id=627967936]
+position = Vector2(517, 276)
+
+[node name="Camera" type="Camera2D" parent="." unique_id=1458715688]
+position = Vector2(400, 225)
+zoom = Vector2(0.8, 0.8)
+
+[node name="Player" parent="." unique_id=1514119169 instance=ExtResource("player")]
+speed = 100.0
+position = Vector2(400, 352)
+
+[node name="Camera2D" parent="Player" index="2" unique_id=1166432308]
+enabled = false
+
+[node name="Return" parent="." unique_id=47423327 instance=ExtResource("door")]
+target_scene = "res://locations/palace.tscn"
+door_id = "royal_throne"
+position = Vector2(400, 438)
+
+[node name="SpawnPoint" parent="Return" index="1"]
+position = Vector2(0, -86)
+
+[editable path="Player"]
+[editable path="Return"]

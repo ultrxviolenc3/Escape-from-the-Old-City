@@ -1,0 +1,260 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://player.tscn" id="player"]
+
+[ext_resource type="PackedScene" path="res://door.tscn" id="door"]
+
+[ext_resource type="Texture2D" path="res://assets/nard_room/WallL.png" id="imgWallL"]
+
+[ext_resource type="Texture2D" path="res://assets/nard_room/North.png" id="imgNorth"]
+
+[ext_resource type="Texture2D" path="res://assets/nard_room/WallR.png" id="imgWallR"]
+
+[ext_resource type="Texture2D" path="res://assets/nard_room/Floor.png" id="imgFloor"]
+
+[ext_resource type="Texture2D" path="res://assets/nard_room/Threshold.png" id="imgThreshold"]
+
+[ext_resource type="Texture2D" path="res://assets/nard_room/Strip.png" id="imgStrip"]
+
+[ext_resource type="Texture2D" path="res://assets/nard_room/Red.png" id="imgRed"]
+
+[ext_resource type="Texture2D" path="res://assets/nard_room/TopRed.png" id="TopRed"]
+
+[ext_resource type="Texture2D" path="res://assets/nard_room/Gold.png" id="imgGold"]
+
+[ext_resource type="Texture2D" path="res://assets/nard_room/TopGold.png" id="TopGold"]
+
+[ext_resource type="Texture2D" path="res://assets/nard_room/Blue.png" id="imgBlue"]
+
+[ext_resource type="Texture2D" path="res://assets/nard_room/TopBlue.png" id="TopBlue"]
+
+[sub_resource type="RectangleShape2D" id="North"]
+size = Vector2(800.0, 164.98405951115834)
+
+[sub_resource type="RectangleShape2D" id="West"]
+size = Vector2(22.48803827751196, 450.0)
+
+[sub_resource type="RectangleShape2D" id="East"]
+size = Vector2(23.444976076555022, 450.0)
+
+[sub_resource type="RectangleShape2D" id="SouthL"]
+size = Vector2(355.02392344497605, 27.73645058448459)
+
+[sub_resource type="RectangleShape2D" id="SouthR"]
+size = Vector2(355.5023923444976, 27.73645058448459)
+
+[sub_resource type="RectangleShape2D" id="Stop"]
+size = Vector2(89.47368421052632, 10.520722635494156)
+
+[sub_resource type="RectangleShape2D" id="SeatL"]
+size = Vector2(143.54066985645932, 19.128586609989373)
+
+[sub_resource type="RectangleShape2D" id="SeatR"]
+size = Vector2(142.58373205741626, 19.128586609989373)
+
+[sub_resource type="RectangleShape2D" id="RedBase"]
+size = Vector2(74.64114832535886, 50.69075451647184)
+
+[sub_resource type="RectangleShape2D" id="RedPlay"]
+size = Vector2(167.4641148325359, 91.33900106269925)
+
+[sub_resource type="RectangleShape2D" id="GoldBase"]
+size = Vector2(74.64114832535886, 50.69075451647184)
+
+[sub_resource type="RectangleShape2D" id="GoldPlay"]
+size = Vector2(167.4641148325359, 91.33900106269925)
+
+[sub_resource type="RectangleShape2D" id="BlueBase"]
+size = Vector2(74.64114832535886, 50.69075451647184)
+
+[sub_resource type="RectangleShape2D" id="BluePlay"]
+size = Vector2(167.4641148325359, 91.33900106269925)
+
+[node name="Nardy" type="Node2D"]
+y_sort_enabled = true
+texture_filter = 2
+
+[node name="Walls" type="StaticBody2D" parent="."]
+
+[node name="North" type="CollisionShape2D" parent="Walls"]
+position = Vector2(400.0, 82.49202975557917)
+shape = SubResource("North")
+
+[node name="West" type="CollisionShape2D" parent="Walls"]
+position = Vector2(11.24401913875598, 225.0)
+shape = SubResource("West")
+
+[node name="East" type="CollisionShape2D" parent="Walls"]
+position = Vector2(788.2775119617224, 225.0)
+shape = SubResource("East")
+
+[node name="SouthL" type="CollisionShape2D" parent="Walls"]
+position = Vector2(177.51196172248802, 438.52284803400636)
+shape = SubResource("SouthL")
+
+[node name="SouthR" type="CollisionShape2D" parent="Walls"]
+position = Vector2(622.2488038277512, 438.52284803400636)
+shape = SubResource("SouthR")
+
+[node name="Stop" type="CollisionShape2D" parent="Walls"]
+position = Vector2(399.7607655502392, 453.8257173219979)
+shape = SubResource("Stop")
+
+[node name="SeatL" type="CollisionShape2D" parent="Walls"]
+position = Vector2(101.43540669856459, 167.37513283740702)
+shape = SubResource("SeatL")
+
+[node name="SeatR" type="CollisionShape2D" parent="Walls"]
+position = Vector2(698.0861244019138, 167.37513283740702)
+shape = SubResource("SeatR")
+
+[node name="WallLArt" type="Sprite2D" parent="."]
+position = Vector2(0.0, 0.0)
+scale = Vector2(0.4784688995215311, 0.4782146652497343)
+centered = false
+texture = ExtResource("imgWallL")
+z_index = -6
+
+[node name="NorthArt" type="Sprite2D" parent="."]
+position = Vector2(240.19138755980862, 0.0)
+scale = Vector2(0.4784688995215311, 0.4782146652497343)
+centered = false
+texture = ExtResource("imgNorth")
+z_index = -6
+
+[node name="WallRArt" type="Sprite2D" parent="."]
+position = Vector2(558.8516746411483, 0.0)
+scale = Vector2(0.4784688995215311, 0.4782146652497343)
+centered = false
+texture = ExtResource("imgWallR")
+z_index = -6
+
+[node name="FloorArt" type="Sprite2D" parent="."]
+position = Vector2(0.0, 193.6769394261424)
+scale = Vector2(0.4784688995215311, 0.4782146652497343)
+centered = false
+texture = ExtResource("imgFloor")
+z_index = -6
+
+[node name="ThresholdArt" type="Sprite2D" parent="."]
+position = Vector2(0.0, 408.87353878852286)
+scale = Vector2(0.4784688995215311, 0.4782146652497343)
+centered = false
+texture = ExtResource("imgThreshold")
+z_index = -6
+
+[node name="StripArt" type="Sprite2D" parent="."]
+position = Vector2(240.19138755980862, 181.72157279489903)
+scale = Vector2(0.4784688995215311, 0.4782146652497343)
+centered = false
+texture = ExtResource("imgStrip")
+z_index = -6
+
+[node name="Red" type="StaticBody2D" parent="."]
+position = Vector2(187.55980861244018, 333.3156216790648)
+
+[node name="RedBase" type="CollisionShape2D" parent="Red"]
+position = Vector2(0.0, 6.216790648246546)
+shape = SubResource("RedBase")
+
+[node name="GameZone" type="Area2D" parent="Red"]
+collision_layer = 0
+collision_mask = 2
+
+[node name="RedPlay" type="CollisionShape2D" parent="Red/GameZone"]
+position = Vector2(0.0, 16.498405951115835)
+shape = SubResource("RedPlay")
+
+[node name="Board" type="Sprite2D" parent="Red"]
+position = Vector2(-41.14832535885167, -44.47396386822529)
+scale = Vector2(0.4784688995215311, 0.4782146652497343)
+centered = false
+texture = ExtResource("TopRed")
+
+[node name="RedArt" type="Sprite2D" parent="Red"]
+position = Vector2(-103.82775119617224, -46.38682252922423)
+scale = Vector2(0.4784688995215311, 0.4782146652497343)
+centered = false
+texture = ExtResource("imgRed")
+z_index = -4
+
+[node name="Gold" type="StaticBody2D" parent="."]
+position = Vector2(612.6794258373205, 333.3156216790648)
+
+[node name="GoldBase" type="CollisionShape2D" parent="Gold"]
+position = Vector2(0.0, 6.216790648246546)
+shape = SubResource("GoldBase")
+
+[node name="GameZone" type="Area2D" parent="Gold"]
+collision_layer = 0
+collision_mask = 2
+
+[node name="GoldPlay" type="CollisionShape2D" parent="Gold/GameZone"]
+position = Vector2(0.0, 16.498405951115835)
+shape = SubResource("GoldPlay")
+
+[node name="Board" type="Sprite2D" parent="Gold"]
+position = Vector2(-41.38755980861244, -44.47396386822529)
+scale = Vector2(0.4784688995215311, 0.4782146652497343)
+centered = false
+texture = ExtResource("TopGold")
+
+[node name="GoldArt" type="Sprite2D" parent="Gold"]
+position = Vector2(-104.06698564593302, -46.38682252922423)
+scale = Vector2(0.4784688995215311, 0.4782146652497343)
+centered = false
+texture = ExtResource("imgGold")
+z_index = -4
+
+[node name="Blue" type="StaticBody2D" parent="."]
+position = Vector2(399.7607655502392, 222.36981934112646)
+
+[node name="BlueBase" type="CollisionShape2D" parent="Blue"]
+position = Vector2(0.0, 6.216790648246546)
+shape = SubResource("BlueBase")
+
+[node name="GameZone" type="Area2D" parent="Blue"]
+collision_layer = 0
+collision_mask = 2
+
+[node name="BluePlay" type="CollisionShape2D" parent="Blue/GameZone"]
+position = Vector2(0.0, 16.498405951115835)
+shape = SubResource("BluePlay")
+
+[node name="Board" type="Sprite2D" parent="Blue"]
+position = Vector2(-41.38755980861244, -38.735387885228484)
+scale = Vector2(0.4784688995215311, 0.4782146652497343)
+centered = false
+texture = ExtResource("TopBlue")
+
+[node name="BlueArt" type="Sprite2D" parent="Blue"]
+position = Vector2(-105.50239234449761, -40.64824654622742)
+scale = Vector2(0.4784688995215311, 0.4782146652497343)
+centered = false
+texture = ExtResource("imgBlue")
+z_index = -4
+
+[node name="Camera" type="Camera2D" parent="."]
+position = Vector2(400,225)
+zoom = Vector2(0.8,0.8)
+
+[node name="Player" parent="." instance=ExtResource("player")]
+position = Vector2(400,352)
+speed = 100.0
+
+[node name="Camera2D" parent="Player" index="2"]
+enabled = false
+
+[node name="Return" parent="." instance=ExtResource("door")]
+position = Vector2(400, 438)
+target_scene = "res://locations/palace.tscn"
+door_id = "royal_nardy"
+
+[node name="SpawnPoint" parent="Return" index="1"]
+position = Vector2(0, -86)
+
+
+
+[editable path="Player"]
+
+[editable path="Return"]
