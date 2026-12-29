@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://bycscvkig44gt"]
+[gd_scene format=3 uid="uid://bpm3t17kykcpl"]
 
 [ext_resource type="Texture2D" uid="uid://3gkgbvxkspc1" path="res://assets/royal_hall/base.png" id="base"]
 [ext_resource type="Texture2D" uid="uid://d3jxqdxvpdsg7" path="res://assets/royal_hall/bench.png" id="bench"]
@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://cf8riiehs8glr" path="res://assets/royal_hall/floor.png" id="floor"]
 [ext_resource type="Texture2D" uid="uid://bxhublnyqcrs6" path="res://assets/royal_hall/frieze.png" id="frieze"]
 [ext_resource type="Texture2D" uid="uid://cfguio6m2oh4d" path="res://assets/royal_hall/gate.png" id="gate"]
+[ext_resource type="PackedScene" path="res://dialogue/npc.tscn" id="guard_npc"]
 [ext_resource type="Texture2D" uid="uid://du56343d3mbso" path="res://assets/royal_hall/Light410.png" id="Light410"]
 [ext_resource type="Texture2D" uid="uid://cscjw0xmoj5qy" path="res://assets/royal_hall/Light524.png" id="Light524"]
 [ext_resource type="Texture2D" uid="uid://ci66oyekie1di" path="res://assets/royal_hall/Light1085.png" id="Light1085"]
@@ -76,303 +77,303 @@ size = Vector2(29, 24)
 [sub_resource type="RectangleShape2D" id="R_Foot7"]
 size = Vector2(29, 24)
 
-[node name="Palace" type="Node2D" unique_id=1342978330]
+[node name="Palace" type="Node2D" unique_id=497134473]
 y_sort_enabled = true
 texture_filter = 2
 
-[node name="Bounds" type="StaticBody2D" parent="." unique_id=1625863873]
+[node name="Bounds" type="StaticBody2D" parent="." unique_id=512334114]
 
-[node name="North" type="CollisionShape2D" parent="Bounds" unique_id=1884049180]
+[node name="North" type="CollisionShape2D" parent="Bounds" unique_id=1764249267]
 position = Vector2(480, 100.13815)
 shape = SubResource("R_North")
 
-[node name="West" type="CollisionShape2D" parent="Bounds" unique_id=201673632]
+[node name="West" type="CollisionShape2D" parent="Bounds" unique_id=958379544]
 position = Vector2(13.779904, 270)
 shape = SubResource("R_West")
 
-[node name="East" type="CollisionShape2D" parent="Bounds" unique_id=1912309808]
+[node name="East" type="CollisionShape2D" parent="Bounds" unique_id=1416479787]
 position = Vector2(946.2201, 270)
 shape = SubResource("R_East")
 
-[node name="SouthLeft" type="CollisionShape2D" parent="Bounds" unique_id=249883275]
+[node name="SouthLeft" type="CollisionShape2D" parent="Bounds" unique_id=840761586]
 position = Vector2(213.58852, 528.5228)
 shape = SubResource("R_SouthLeft")
 
-[node name="SouthRight" type="CollisionShape2D" parent="Bounds" unique_id=1470062427]
+[node name="SouthRight" type="CollisionShape2D" parent="Bounds" unique_id=441154891]
 position = Vector2(746.4115, 528.5228)
 shape = SubResource("R_SouthRight")
 
-[node name="CityStop" type="CollisionShape2D" parent="Bounds" unique_id=1394741244]
+[node name="CityStop" type="CollisionShape2D" parent="Bounds" unique_id=1154603750]
 position = Vector2(480, 544.5909)
 shape = SubResource("R_CityStop")
 
-[node name="Seats" type="CollisionShape2D" parent="Bounds" unique_id=1716859769]
+[node name="Seats" type="CollisionShape2D" parent="Bounds" unique_id=368716372]
 position = Vector2(118.56459, 199.70244)
 shape = SubResource("R_Seats")
 
-[node name="LeftRail" type="CollisionShape2D" parent="Bounds" unique_id=1429442320]
+[node name="LeftRail" type="CollisionShape2D" parent="Bounds" unique_id=1549856309]
 position = Vector2(370.04785, 229.82997)
 shape = SubResource("R_LeftRail")
 
-[node name="RightRail" type="CollisionShape2D" parent="Bounds" unique_id=2101291779]
+[node name="RightRail" type="CollisionShape2D" parent="Bounds" unique_id=343403005]
 position = Vector2(589.95215, 229.82997)
 shape = SubResource("R_RightRail")
 
-[node name="Decor" type="Node2D" parent="." unique_id=1982206924]
+[node name="Decor" type="Node2D" parent="." unique_id=1917714498]
 
-[node name="floor" type="Sprite2D" parent="Decor" unique_id=1265131793]
+[node name="floor" type="Sprite2D" parent="Decor" unique_id=1695927601]
 z_index = -6
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("floor")
 centered = false
 
-[node name="west" type="Sprite2D" parent="Decor" unique_id=1162932909]
+[node name="west" type="Sprite2D" parent="Decor" unique_id=1115160537]
 z_index = -6
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("west")
 centered = false
 
-[node name="east" type="Sprite2D" parent="Decor" unique_id=1759602232]
+[node name="east" type="Sprite2D" parent="Decor" unique_id=1749135951]
 z_index = -6
 position = Vector2(932.4402, 0)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("east")
 centered = false
 
-[node name="base" type="Sprite2D" parent="Decor" unique_id=1826479437]
+[node name="base" type="Sprite2D" parent="Decor" unique_id=1896376406]
 z_index = -6
 position = Vector2(0, 509.0117)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("base")
 centered = false
 
-[node name="frieze" type="Sprite2D" parent="Decor" unique_id=931987651]
+[node name="frieze" type="Sprite2D" parent="Decor" unique_id=41220458]
 z_index = -6
 position = Vector2(27.559809, 0)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("frieze")
 centered = false
 
-[node name="cornice" type="Sprite2D" parent="Decor" unique_id=893006532]
+[node name="cornice" type="Sprite2D" parent="Decor" unique_id=1285937817]
 z_index = -6
 position = Vector2(600, 0)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("cornice")
 centered = false
 
-[node name="tree" type="Sprite2D" parent="Decor" unique_id=1703605427]
+[node name="tree" type="Sprite2D" parent="Decor" unique_id=205001432]
 z_index = -6
 position = Vector2(27.559809, 33.28374)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("tree")
 centered = false
 
-[node name="bench" type="Sprite2D" parent="Decor" unique_id=777313620]
+[node name="bench" type="Sprite2D" parent="Decor" unique_id=285653098]
 z_index = -6
 position = Vector2(86.124405, 146.90755)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("bench")
 centered = false
 
-[node name="tapestry" type="Sprite2D" parent="Decor" unique_id=380874341]
+[node name="tapestry" type="Sprite2D" parent="Decor" unique_id=1861219842]
 z_index = -6
 position = Vector2(86.124405, 33.28374)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("tapestry")
 centered = false
 
-[node name="windowsL" type="Sprite2D" parent="Decor" unique_id=1812361709]
+[node name="windowsL" type="Sprite2D" parent="Decor" unique_id=722116345]
 z_index = -6
 position = Vector2(215.311, 33.28374)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("windowsL")
 centered = false
 
-[node name="windowsR" type="Sprite2D" parent="Decor" unique_id=951709070]
+[node name="windowsR" type="Sprite2D" parent="Decor" unique_id=1879647214]
 z_index = -6
 position = Vector2(600, 33.28374)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("windowsR")
 centered = false
 
-[node name="gate" type="Sprite2D" parent="Decor" unique_id=1062852854]
+[node name="gate" type="Sprite2D" parent="Decor" unique_id=712791811]
 z_index = -6
 position = Vector2(360, 0)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("gate")
 centered = false
 
-[node name="plaque" type="Sprite2D" parent="Decor" unique_id=356866364]
+[node name="plaque" type="Sprite2D" parent="Decor" unique_id=1403379903]
 z_index = -6
 position = Vector2(751.00476, 33.28374)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("plaque")
 centered = false
 
-[node name="passage" type="Sprite2D" parent="Decor" unique_id=635269221]
+[node name="passage" type="Sprite2D" parent="Decor" unique_id=262805998]
 z_index = -6
 position = Vector2(751.00476, 77.47078)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("passage")
 centered = false
 
-[node name="mat" type="Sprite2D" parent="Decor" unique_id=237038128]
+[node name="mat" type="Sprite2D" parent="Decor" unique_id=1127344733]
 z_index = -6
 position = Vector2(817.0335, 204.86716)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("mat")
 centered = false
 
-[node name="stairs" type="Sprite2D" parent="Decor" unique_id=842624682]
+[node name="stairs" type="Sprite2D" parent="Decor" unique_id=2080921810]
 z_index = -6
 position = Vector2(335.88516, 175.60042)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("stairs")
 centered = false
 
-[node name="carpet" type="Sprite2D" parent="Decor" unique_id=79712195]
+[node name="carpet" type="Sprite2D" parent="Decor" unique_id=1249566808]
 z_index = -6
 position = Vector2(358.27753, 309.30923)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("carpet")
 centered = false
 
-[node name="Light410" type="Sprite2D" parent="Decor" unique_id=2076869740]
+[node name="Light410" type="Sprite2D" parent="Decor" unique_id=1488333538]
 z_index = -6
 position = Vector2(235.4067, 192.2423)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("Light410")
 centered = false
 
-[node name="Light524" type="Sprite2D" parent="Decor" unique_id=2124211189]
+[node name="Light524" type="Sprite2D" parent="Decor" unique_id=264252948]
 z_index = -6
 position = Vector2(300.86124, 192.2423)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("Light524")
 centered = false
 
-[node name="Light1085" type="Sprite2D" parent="Decor" unique_id=758962263]
+[node name="Light1085" type="Sprite2D" parent="Decor" unique_id=1399988883]
 z_index = -6
 position = Vector2(622.9665, 192.2423)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("Light1085")
 centered = false
 
-[node name="Light1201" type="Sprite2D" parent="Decor" unique_id=1743021565]
+[node name="Light1201" type="Sprite2D" parent="Decor" unique_id=155771969]
 z_index = -6
 position = Vector2(689.5694, 192.2423)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("Light1201")
 centered = false
 
-[node name="Pillar0" type="StaticBody2D" parent="." unique_id=1956172900]
+[node name="Pillar0" type="StaticBody2D" parent="." unique_id=1538596526]
 position = Vector2(186.0287, 312.31454)
 
-[node name="Stone" type="Sprite2D" parent="Pillar0" unique_id=1110462552]
+[node name="Stone" type="Sprite2D" parent="Pillar0" unique_id=1940685611]
 position = Vector2(0, -25.67269)
 scale = Vector2(0.5590531, 0.5266912)
 texture = ExtResource("column")
 
-[node name="Foot0" type="CollisionShape2D" parent="Pillar0" unique_id=380096778]
+[node name="Foot0" type="CollisionShape2D" parent="Pillar0" unique_id=1230365011]
 position = Vector2(0, 20)
 shape = SubResource("R_Foot0")
 
-[node name="Pillar1" type="StaticBody2D" parent="." unique_id=1990593225]
+[node name="Pillar1" type="StaticBody2D" parent="." unique_id=1533836269]
 position = Vector2(314.64114, 312.31454)
 
-[node name="Stone" type="Sprite2D" parent="Pillar1" unique_id=1008318002]
+[node name="Stone" type="Sprite2D" parent="Pillar1" unique_id=2098416616]
 position = Vector2(0, -25.67269)
 scale = Vector2(0.5590531, 0.5266912)
 texture = ExtResource("column")
 
-[node name="Foot1" type="CollisionShape2D" parent="Pillar1" unique_id=1267288519]
+[node name="Foot1" type="CollisionShape2D" parent="Pillar1" unique_id=973564278]
 position = Vector2(0, 20)
 shape = SubResource("R_Foot1")
 
-[node name="Pillar2" type="StaticBody2D" parent="." unique_id=431123886]
+[node name="Pillar2" type="StaticBody2D" parent="." unique_id=952322655]
 position = Vector2(645.3588, 312.31454)
 
-[node name="Stone" type="Sprite2D" parent="Pillar2" unique_id=1690662642]
+[node name="Stone" type="Sprite2D" parent="Pillar2" unique_id=530263037]
 position = Vector2(0, -25.67269)
 scale = Vector2(0.5590531, 0.5266912)
 texture = ExtResource("column")
 
-[node name="Foot2" type="CollisionShape2D" parent="Pillar2" unique_id=1416457079]
+[node name="Foot2" type="CollisionShape2D" parent="Pillar2" unique_id=861089783]
 position = Vector2(0, 20)
 shape = SubResource("R_Foot2")
 
-[node name="Pillar3" type="StaticBody2D" parent="." unique_id=1332080308]
+[node name="Pillar3" type="StaticBody2D" parent="." unique_id=681369875]
 position = Vector2(774.5455, 312.31454)
 
-[node name="Stone" type="Sprite2D" parent="Pillar3" unique_id=24765575]
+[node name="Stone" type="Sprite2D" parent="Pillar3" unique_id=737921596]
 position = Vector2(0, -25.67269)
 scale = Vector2(0.5590531, 0.5266912)
 texture = ExtResource("column")
 
-[node name="Foot3" type="CollisionShape2D" parent="Pillar3" unique_id=1874408114]
+[node name="Foot3" type="CollisionShape2D" parent="Pillar3" unique_id=1328560966]
 position = Vector2(0, 20)
 shape = SubResource("R_Foot3")
 
-[node name="Pillar4" type="StaticBody2D" parent="." unique_id=2046801829]
+[node name="Pillar4" type="StaticBody2D" parent="." unique_id=1227134522]
 position = Vector2(186.0287, 443.72794)
 
-[node name="Stone" type="Sprite2D" parent="Pillar4" unique_id=693701572]
+[node name="Stone" type="Sprite2D" parent="Pillar4" unique_id=74508396]
 position = Vector2(0, -30.837406)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("column")
 
-[node name="Foot4" type="CollisionShape2D" parent="Pillar4" unique_id=581553432]
+[node name="Foot4" type="CollisionShape2D" parent="Pillar4" unique_id=821695113]
 position = Vector2(0, 20)
 shape = SubResource("R_Foot4")
 
-[node name="Pillar5" type="StaticBody2D" parent="." unique_id=722734429]
+[node name="Pillar5" type="StaticBody2D" parent="." unique_id=1500302769]
 position = Vector2(314.64114, 443.72794)
 
-[node name="Stone" type="Sprite2D" parent="Pillar5" unique_id=2044603110]
+[node name="Stone" type="Sprite2D" parent="Pillar5" unique_id=1965014493]
 position = Vector2(0, -30.837406)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("column")
 
-[node name="Foot5" type="CollisionShape2D" parent="Pillar5" unique_id=1205272505]
+[node name="Foot5" type="CollisionShape2D" parent="Pillar5" unique_id=1731930584]
 position = Vector2(0, 20)
 shape = SubResource("R_Foot5")
 
-[node name="Pillar6" type="StaticBody2D" parent="." unique_id=2100907314]
+[node name="Pillar6" type="StaticBody2D" parent="." unique_id=1524619056]
 position = Vector2(645.3588, 443.72794)
 
-[node name="Stone" type="Sprite2D" parent="Pillar6" unique_id=1198908195]
+[node name="Stone" type="Sprite2D" parent="Pillar6" unique_id=613474544]
 position = Vector2(0, -30.837406)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("column")
 
-[node name="Foot6" type="CollisionShape2D" parent="Pillar6" unique_id=1895459769]
+[node name="Foot6" type="CollisionShape2D" parent="Pillar6" unique_id=649991001]
 position = Vector2(0, 20)
 shape = SubResource("R_Foot6")
 
-[node name="Pillar7" type="StaticBody2D" parent="." unique_id=1338120162]
+[node name="Pillar7" type="StaticBody2D" parent="." unique_id=718011014]
 position = Vector2(774.5455, 443.72794)
 
-[node name="Stone" type="Sprite2D" parent="Pillar7" unique_id=589823532]
+[node name="Stone" type="Sprite2D" parent="Pillar7" unique_id=263837075]
 position = Vector2(0, -30.837406)
 scale = Vector2(0.57416266, 0.5738576)
 texture = ExtResource("column")
 
-[node name="Foot7" type="CollisionShape2D" parent="Pillar7" unique_id=551269079]
+[node name="Foot7" type="CollisionShape2D" parent="Pillar7" unique_id=1285282220]
 position = Vector2(0, 20)
 shape = SubResource("R_Foot7")
 
-[node name="HallCamera" type="Camera2D" parent="." unique_id=1144873015]
+[node name="HallCamera" type="Camera2D" parent="." unique_id=428866280]
 position = Vector2(480, 270)
 zoom = Vector2(0.6666667, 0.6666667)
 
-[node name="Player" parent="." unique_id=505571399 instance=ExtResource("player")]
+[node name="Player" parent="." unique_id=45995105 instance=ExtResource("player")]
 speed = 100.0
 position = Vector2(480, 406)
 
 [node name="Camera2D" parent="Player" index="2" unique_id=1166432308]
 enabled = false
 
-[node name="Exit" parent="." unique_id=2030984142 instance=ExtResource("door")]
+[node name="Exit" parent="." unique_id=326673057 instance=ExtResource("door")]
 target_scene = "res://world.tscn"
 door_id = "palace"
 position = Vector2(480, 507)
@@ -380,7 +381,7 @@ position = Vector2(480, 507)
 [node name="SpawnPoint" parent="Exit" index="1"]
 position = Vector2(0, -101)
 
-[node name="ThroneZone" parent="." unique_id=1762010081 instance=ExtResource("door")]
+[node name="ThroneZone" parent="." unique_id=719161753 instance=ExtResource("door")]
 target_scene = "res://locations/throne.tscn"
 door_id = "royal_throne"
 position = Vector2(480, 230)
@@ -388,7 +389,7 @@ position = Vector2(480, 230)
 [node name="SpawnPoint" parent="ThroneZone" index="1"]
 position = Vector2(0, 45)
 
-[node name="NardyZone" parent="." unique_id=390111753 instance=ExtResource("door")]
+[node name="NardyZone" parent="." unique_id=1863521598 instance=ExtResource("door")]
 target_scene = "res://locations/nardy.tscn"
 door_id = "royal_nardy"
 position = Vector2(842, 223)
@@ -396,19 +397,39 @@ position = Vector2(842, 223)
 [node name="SpawnPoint" parent="NardyZone" index="1"]
 position = Vector2(0, 41)
 
-[node name="GuardLeft" type="Marker2D" parent="." unique_id=167216107]
+[node name="GuardLeft" parent="." unique_id=1451442324 instance=ExtResource("guard_npc")]
 position = Vector2(420, 264)
 
-[node name="GuardRight" type="Marker2D" parent="." unique_id=633770797]
+[node name="GuardRight" parent="." unique_id=607927547 instance=ExtResource("guard_npc")]
+dialogue_file = "res://dialogue/palace_right.json"
 position = Vector2(540, 264)
 
-[node name="FromThrone" type="Marker2D" parent="." unique_id=1064901701]
+[node name="Actor" parent="GuardRight" index="2"]
+flip_h = true
+
+[node name="Box" parent="GuardRight/UI" index="0"]
+anchors_preset = 7
+
+[node name="Portrait" parent="GuardRight/UI/Box" index="0"]
+layout_mode = 0
+
+[node name="Name" parent="GuardRight/UI/Box" index="1"]
+layout_mode = 0
+
+[node name="Line" parent="GuardRight/UI/Box" index="2"]
+layout_mode = 0
+
+[node name="Next" parent="GuardRight/UI/Box" index="3"]
+layout_mode = 0
+
+[node name="FromThrone" type="Marker2D" parent="." unique_id=133570014]
 position = Vector2(480, 275)
 
-[node name="FromNardy" type="Marker2D" parent="." unique_id=1406122524]
+[node name="FromNardy" type="Marker2D" parent="." unique_id=1766294206]
 position = Vector2(842, 264)
 
 [editable path="Player"]
 [editable path="Exit"]
 [editable path="ThroneZone"]
 [editable path="NardyZone"]
+[editable path="GuardRight"]

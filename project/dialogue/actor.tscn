@@ -1,0 +1,19 @@
+[gd_scene format=3]
+[ext_resource type="Texture2D" path="res://dialogue/art/idle_000.png" id="f1"]
+[ext_resource type="Texture2D" path="res://dialogue/art/idle_100.png" id="f2"]
+[ext_resource type="Texture2D" path="res://dialogue/art/idle_101.png" id="f3"]
+[ext_resource type="Texture2D" path="res://dialogue/art/talk_000.png" id="f4"]
+[ext_resource type="Texture2D" path="res://dialogue/art/talk_010.png" id="f5"]
+[ext_resource type="Texture2D" path="res://dialogue/art/talk_120.png" id="f6"]
+[ext_resource type="Texture2D" path="res://dialogue/art/talk_110.png" id="f7"]
+[ext_resource type="Texture2D" path="res://dialogue/art/talk_100.png" id="f8"]
+[ext_resource type="Texture2D" path="res://dialogue/art/talk_030.png" id="f9"]
+[ext_resource type="Texture2D" path="res://dialogue/art/talk_020.png" id="f10"]
+[sub_resource type="SpriteFrames" id="Guard"]
+animations = [{"frames": [{"duration": 8.0, "texture": ExtResource("f1")},{"duration": 7.0, "texture": ExtResource("f2")},{"duration": 1.0, "texture": ExtResource("f3")},{"duration": 3.0, "texture": ExtResource("f2")},{"duration": 10.0, "texture": ExtResource("f1")},{"duration": 9.0, "texture": ExtResource("f2")},{"duration": 5.0, "texture": ExtResource("f1")}], "loop": true, "name": &"idle", "speed": 10.0},
+{"frames": [{"duration": 1.0, "texture": ExtResource("f4")},{"duration": 1.0, "texture": ExtResource("f5")},{"duration": 1.0, "texture": ExtResource("f6")},{"duration": 1.0, "texture": ExtResource("f7")},{"duration": 1.0, "texture": ExtResource("f8")},{"duration": 1.0, "texture": ExtResource("f9")},{"duration": 1.0, "texture": ExtResource("f10")},{"duration": 1.0, "texture": ExtResource("f5")},{"duration": 1.0, "texture": ExtResource("f4")},{"duration": 1.0, "texture": ExtResource("f4")},{"duration": 1.0, "texture": ExtResource("f5")},{"duration": 1.0, "texture": ExtResource("f10")},{"duration": 1.0, "texture": ExtResource("f9")},{"duration": 1.0, "texture": ExtResource("f7")},{"duration": 1.0, "texture": ExtResource("f8")},{"duration": 1.0, "texture": ExtResource("f8")}], "loop": true, "name": &"talk", "speed": 10.0}]
+[node name="Guard" type="AnimatedSprite2D"]
+texture_filter = 2
+sprite_frames = SubResource("Guard")
+animation = &"idle"
+autoplay = "idle"

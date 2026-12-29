@@ -32,7 +32,7 @@ void SceneTransition::_bind_methods() {
     );
 }
 
-// Появление персонажа возле нужной двери
+
 void SceneTransition::_ready() {
     if (Engine::get_singleton()->is_editor_hint())
         return;
@@ -64,7 +64,7 @@ void SceneTransition::_ready() {
     }
 }
 
-// Переход между локациями
+
 void SceneTransition::_physics_process(double delta) {
     if (Engine::get_singleton()->is_editor_hint())
         return;
@@ -76,6 +76,13 @@ void SceneTransition::_physics_process(double delta) {
 
     bool nearby = player && overlaps_body(player);
     auto *hint = Object::cast_to<Label>(get_node_or_null("Hint"));
+
+    if (get_tree()->has_meta("dialogue_active") ||
+        int64_t(get_tree()->get_meta("dialogue_tick", -1))
+            == get_tree()->get_frame()) {
+        nearby = false;
+            }
+
     if (hint) hint->set_visible(nearby);
 
     if (nearby && Input::get_singleton()->is_action_just_pressed("interact")

@@ -5,6 +5,7 @@
 #include <godot_cpp/core/defs.hpp>
 #include <godot_cpp/godot.hpp>
 
+#include "dialogue/dialogue_npc.h"
 #include "travel/scene_transition.h"
 #include "example_class.h"
 #include "menu/main_menu.h"
@@ -20,6 +21,7 @@ void initialize_gdextension_types(ModuleInitializationLevel p_level)
     GDREGISTER_CLASS(Player);
 	GDREGISTER_CLASS(SceneTransition);
 	GDREGISTER_CLASS(MainMenu);
+	GDREGISTER_CLASS(DialogueNPC);
 }
 
 void uninitialize_gdextension_types(ModuleInitializationLevel p_level) {

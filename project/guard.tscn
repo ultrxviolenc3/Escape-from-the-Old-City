@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://dsahnst5oc0cj"]
+
+[ext_resource type="Texture2D" uid="uid://kvgxey17poce" path="res://assets/guard_anim/idle_000.png" id="1_1krou"]
+[ext_resource type="Texture2D" uid="uid://dxk5efq1camh6" path="res://assets/guard_anim/idle_100.png" id="2_c42mr"]
+[ext_resource type="Texture2D" uid="uid://2p0xnwokqfca" path="res://assets/guard_anim/idle_101.png" id="3_i81e8"]
+[ext_resource type="Texture2D" uid="uid://huc8iirbbp2j" path="res://assets/guard_anim/talk_000.png" id="4_h1n8b"]
+[ext_resource type="Texture2D" uid="uid://bnq2vq01gk8a4" path="res://assets/guard_anim/talk_010.png" id="5_f0eh5"]
+[ext_resource type="Texture2D" uid="uid://irhbpusflyyc" path="res://assets/guard_anim/talk_120.png" id="6_0p1hx"]
+[ext_resource type="Texture2D" uid="uid://e0re5fxfoxih" path="res://assets/guard_anim/talk_110.png" id="7_o2u0v"]
+[ext_resource type="Texture2D" uid="uid://cay22et376pwh" path="res://assets/guard_anim/talk_100.png" id="8_2c4ua"]
+[ext_resource type="Texture2D" uid="uid://bka82btuileuj" path="res://assets/guard_anim/talk_030.png" id="9_bnn4h"]
+[ext_resource type="Texture2D" uid="uid://bi1tei0rqp42m" path="res://assets/guard_anim/talk_020.png" id="10_5435c"]
+
+[sub_resource type="SpriteFrames" id="Guard"]
+animations = [{
+"frames": [{
+"duration": 8.0,
+"texture": ExtResource("1_1krou")
+}, {
+"duration": 7.0,
+"texture": ExtResource("2_c42mr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_i81e8")
+}, {
+"duration": 3.0,
+"texture": ExtResource("2_c42mr")
+}, {
+"duration": 10.0,
+"texture": ExtResource("1_1krou")
+}, {
+"duration": 9.0,
+"texture": ExtResource("2_c42mr")
+}, {
+"duration": 5.0,
+"texture": ExtResource("1_1krou")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_h1n8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_f0eh5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_0p1hx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_o2u0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2c4ua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bnn4h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_5435c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_f0eh5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_h1n8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_h1n8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_f0eh5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_5435c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bnn4h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_o2u0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2c4ua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_2c4ua")
+}],
+"loop": 1,
+"name": &"talk",
+"speed": 10.0
+}]
+
+[node name="Guard" type="AnimatedSprite2D" unique_id=2082100520]
+texture_filter = 2
+sprite_frames = SubResource("Guard")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.5072354
